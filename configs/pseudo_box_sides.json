@@ -1,0 +1,32 @@
+{
+  "coord": "letterbox_640",
+  "imgsz": 640,
+  "note": "Square pseudo-box side lengths in input pixels after letterboxing to 640 x 640.",
+  "by_class_id": {
+    "0": 12,
+    "1": 12,
+    "2": 15,
+    "3": 8,
+    "4": 10,
+    "5": 18,
+    "6": 20
+  },
+  "by_species": {
+    "gudu": 12,
+    "jugudao": 12,
+    "mixiang": 15,
+    "yumixiang": 18,
+    "shushi": 8,
+    "xiuchibiangudao": 10,
+    "huabanpidu": 20
+  },
+  "class_names": {
+    "0": "gudu",
+    "1": "jugudao",
+    "2": "mixiang",
+    "3": "shushi",
+    "4": "xiuchibiangudao",
+    "5": "yumixiang",
+    "6": "huabanpidu"
+  }
+}
